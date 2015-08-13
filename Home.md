@@ -22,12 +22,17 @@ Where:
 
 This produces a file called "taxonomy.json", which is loaded from the provided "index.html" to display the starburst graph.
 
-To see the visualisation in action, click the following
+To see the visualisation in action, check the following:
 
- [sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/index.html):
+ [sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/index.html)
 
+ [sequential sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/sequential_sunburst/sequential_sunburst.html)
 
+ [treemap](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/treemap.html)
 
+ [bubble chart](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/bubble_chart.html)
+
+ [circle packing](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/circle_packing.html)
 
 
 
