@@ -22,7 +22,7 @@ Where:
 
 This produces a file called "taxonomy.json", which is loaded from the provided "index.html" to display the starburst graph.
 
-To see the visualisation in action, check the following:
+To see this and other visualisations of the JSON in action, check the following:
 
  [sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/index.html)
 
