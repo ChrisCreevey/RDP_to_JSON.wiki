@@ -17,7 +17,7 @@ Where:
 "OTU_totals.txt" is a file detailing the abundance of each OTU.
 "80" represents a cutoff for the classification (representing 80%).
 
-To see the result, click here:
+To see the result, click [here](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/index.html):
 
 
 
