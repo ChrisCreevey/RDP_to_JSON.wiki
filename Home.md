@@ -26,7 +26,7 @@ To see the visualisation in action, check the following:
 
  [sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/index.html)
 
- [sequential sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/sequential_sunburst/sequential_sunburst.html)
+ [sequential sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/sequential_sunburst.html)
 
  [treemap](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/treemap.html)
 
