@@ -1,0 +1,24 @@
+Welcome to the RDP_to_JSON wiki!
+
+This is a C programme to create a JSON file from a taxonomy assignment from the RDP classifier (https://rdp.cme.msu.edu/) combined with totals for abundances for the OTUs, in order to create a sunburst partition graph (see http://bl.ocks.org/mbostock/4063423).
+
+To compile the code simply run:
+
+`cc RDP_to_JSON.c -o RDP_to_JSON`
+
+(ignore the warnings)
+
+Then run the tool using the provided examples with:
+
+`./RDP_to_JSON allrank_OTU.fas_classified.txt OTU_totals.txt 80`
+
+Where:
+"allrank_OTU.fas_classified.txt" is the unchanged output from the allrank results from the RDP classifier
+"OTU_totals.txt" is a file detailing the abundance of each OTU.
+"80" represents a cutoff for the classification (representing 80%).
+
+To see the result, click here:
+
+
+
+
