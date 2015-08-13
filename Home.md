@@ -14,7 +14,9 @@ Then run the tool using the provided examples with:
 
 Where:
 "allrank_OTU.fas_classified.txt" is the unchanged output from the allrank results from the RDP classifier
+
 "OTU_totals.txt" is a file detailing the abundance of each OTU.
+
 "80" represents a cutoff for the classification (representing 80%).
 
 To see the result, click [here](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/index.html):
