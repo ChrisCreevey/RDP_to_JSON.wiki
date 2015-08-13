@@ -13,6 +13,7 @@ Then run the tool using the provided examples with:
 `./RDP_to_JSON allrank_OTU.fas_classified.txt OTU_totals.txt 80`
 
 Where:
+
 "allrank_OTU.fas_classified.txt" is the unchanged output from the allrank results from the RDP classifier
 
 "OTU_totals.txt" is a file detailing the abundance of each OTU.
