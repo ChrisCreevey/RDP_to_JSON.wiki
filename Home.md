@@ -1,6 +1,6 @@
 Welcome to the RDP_to_JSON wiki!
 
-This is a C programme to create a JSON file from a taxonomy assignment from the RDP classifier (https://rdp.cme.msu.edu/) combined with totals for abundances for the OTUs, in order to create a sunburst partition graph (see http://bl.ocks.org/mbostock/4063423).
+This is a C programme to create a JSON file from a taxonomy assignment from the RDP classifier (https://rdp.cme.msu.edu/) combined with totals for abundances for the OTUs, in order to create a visualisations using the D3 javascript library (see https://github.com/mbostock/d3/wiki/Gallery for examples).
 
 To compile the code simply run:
 
@@ -20,9 +20,11 @@ Where:
 
 "80" represents a cutoff for the classification (representing 80%).
 
-This produces a file called "taxonomy.json", which is loaded from the provided "index.html" to display the starburst graph.
+This produces a file called "taxonomy.json", which is used for visualisation.
 
-To see this and other visualisations of the JSON in action, check the following:
+The enclosed modified html files allow visualisation for the OTU data in the following formats:
+
+(Follow links for live examples using given data in the archive)
 
  [sunburst](http://rawgit.com/ChrisCreevey/RDP_to_JSON/master/index.html)
 
